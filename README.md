@@ -2,22 +2,16 @@
 
 Software engineer in Gdańsk. At Dell I build and test systems that sit close to the hardware: large Linux clusters and PowerStore storage. Before that I spent two and a half years at Intel on CPU microcode and firmware validation.
 
-Outside my day job I design and run the software and infrastructure behind several large billiards and darts venues in Poland. Not a single app, but the whole place: who works when, what the tables and lights are doing, whether the network is healthy, what goes out on social media and what shows up on the screens. I looked for something that does this for venues like these and couldn't find it, so I built it end to end.
+Outside my day job I design and run the software and infrastructure behind several large venues in Poland. Not a single app, but the whole place, end to end. I haven't found anything like it for venues of this kind anywhere in the world, so I built it myself.
 
-What that covers today:
+- **Control.** Everything in a venue that can be switched, scheduled or watched is driven from one place, on site or remotely.
+- **Network monitoring.** Each venue reports its links and critical devices every few seconds. If a site goes dark, I know within a minute.
+- **Running the business.** Staff, planning and day-to-day operations live in the same system instead of spreadsheets and paper.
 
-- **Control over the venue.** Tables, lights and devices switched from a phone, a fleet of tablets managed remotely, games and scoreboards running on the local network.
-- **Network monitoring.** Every venue reports its uplinks, tills, access points and router load every few seconds. If a site goes dark, I know within a minute.
-- **Running the business.** Staff scheduling and timesheets, membership fees, scheduled publishing to Instagram and Facebook, content for the in-venue TVs.
-
-The code is private because it runs real venues and touches staff and member data. The green squares below are where the time goes. Happy to walk through any of it on a call.
+The code is private. It runs real venues every day and handles staff and customer data, so it stays closed. The activity graph below shows where the time goes, and I'm happy to walk through any part of it on a call.
 
 ## Tools
 
-**Software:** Node.js, Express, PostgreSQL, plain HTML/CSS/JS, React, PowerShell, Python, GitHub Actions, Railway, Netlify, Cloudflare Tunnel
-
-**Hardware and networking:** DOMIQ Base controllers, MikroTik and TP-Link Omada routers, SNMP, Android tablets in kiosk mode, Windows services on venue PCs
-
-**At work:** Python, pytest, Playwright, Linux, C#, GitLab CI, Jenkins
+Node.js, Express, PostgreSQL, React, Python, PowerShell, C#, Linux, pytest, Playwright, GitHub Actions, GitLab CI, Jenkins, Railway, Netlify, Cloudflare Tunnel, DOMIQ, MikroTik, SNMP, Windows services
 
 [LinkedIn](https://www.linkedin.com/in/marcinkwiecien)
